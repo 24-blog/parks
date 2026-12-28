@@ -102,7 +102,7 @@ a{{color:var(--link);font-weight:600}}
 small{{display:block}}
 p{{margin:6px 0 0;white-space:pre-wrap}}
 </style></head><body>
-<header><a href="{URL}" target="_blank" rel="noopener">id:{USER}</a> {now:%Y/%m/%d %H:%M} 取得</header>
+<header>はてな民掲示板PARKs<br><a href="{URL}" target="_blank" rel="noopener">id:{USER}</a> {now:%Y/%m/%d %H:%M} 取得</header>
 <ul>{cards}</ul>
 </body></html>"""
 
