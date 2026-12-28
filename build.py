@@ -92,8 +92,7 @@ def render(items, now):
 <meta name="robots" content="noindex">
 <title>{USER} のパークス</title>
 <style>
-:root{{color-scheme:light dark;--bg:#fff;--fg:#222;--sub:#666;--line:#ddd;--link:#2f6b1c}}
-@media(prefers-color-scheme:dark){{:root{{--bg:#181a18;--fg:#e6e6e6;--sub:#a0a0a0;--line:#383b38;--link:#8fce78}}}}
+:root{{color-scheme:light;--bg:#fff;--fg:#444;--sub:#747474;--line:#ececec;--link:#4a7c59}}
 body{{margin:0;padding:0 14px;background:var(--bg);color:var(--fg);font:14px/1.7 system-ui,sans-serif;overflow-wrap:anywhere}}
 header,small{{color:var(--sub);font-size:12px}}
 header{{padding:10px 0;border-bottom:1px solid var(--line)}}
