@@ -1,5 +1,5 @@
-#### 手動による再実行
-update-timeline<br>
+データ取得失敗時は< br>
+update-timelineで再実行する。
 
 
 > [!CAUTION]
